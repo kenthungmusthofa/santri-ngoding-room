@@ -1285,8 +1285,8 @@
     // =====================
     // KONFIGURASI LOGIN
     // =====================
-    const ADMIN_USERNAME = "admin";
-    const ADMIN_PASSWORD = "kepagar123";
+    const ADMIN_USERNAME = ""; // kredensial dihapus 2026-12-17; login admin dinonaktifkan sampai ada backend auth
+    const ADMIN_PASSWORD = "";
 
     // =====================
     // DOM ELEMENTS
@@ -1464,7 +1464,7 @@
         const username = document.getElementById("username").value.trim();
         const password = document.getElementById("password").value;
 
-        if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
+        if (ADMIN_USERNAME && ADMIN_PASSWORD && username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
           isAdmin = true;
           closeLoginModal();
           enableEditMode();

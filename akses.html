@@ -50,21 +50,10 @@
 
 <script>
 function cekKunci() {
-    const pass = document.getElementById("kunci").value;
-    const tujuan = new URLSearchParams(window.location.search).get("tujuan");
-
-    if (pass === "PagarnyaNUdanBangsa") {
-        // Tentukan tujuan sesuai parameter
-        let halaman = "";
-
-        switch(tujuan) {
-            case "sejarah": halaman = "sejarah-pagarnusa.html"; break;
-            case "prasetya": halaman = "prasetya-pagarnusa.html"; break;
-            case "arti-badge": halaman = "arti-badge-pagarnusa.html"; break;
-            case "tingkatan": halaman = "tingkatan-pagarnusa.html"; break;
-            case "struktur": halaman = "struktur-pimpinan-pagarnusa.html"; break;
-            default: halaman = "index.html";
-        }
+    // Gerbang kata kunci dinonaktifkan 2026-12-17: kredensial hardcoded dihapus dari repo publik.
+    // Akses anggota yang sungguhan memerlukan backend/auth, bukan kata kunci di sisi klien.
+    document.getElementById("error").textContent = "Akses kata kunci sedang dinonaktifkan. Hubungi pengurus untuk akses anggota.";
+  }
 
         window.location.href = halaman;
     } else {
